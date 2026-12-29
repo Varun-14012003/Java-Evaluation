@@ -1,6 +1,11 @@
 Features of Java:
-1. Object Oriented: Java is an object oriented language which helps in binding the data and objects in a class. 
-2. Machine Independent: It is not dependent on the machine or OS of the machine used.
-3. Multi threading: It breaks down a task into smaller sub-task which execute independently allowing the program to utilize maximum CPU efficiency.
-4. Simple: It is a simple low level language.
-5. Platform Independent: It can run on any platform. 
+Simple: Its syntax is similar to C/C++, but it drops complex features such as explicit pointers and operator overloading.
+Object-oriented: Code is organised into classes and objects, using encapsulation, inheritance, polymorphism and abstraction.
+Platform independent: Source code compiles to bytecode, which runs on any system with a suitable JVM ("write once, run anywhere").
+Secure: Programs run inside the JVM, bytecode is verified, and direct memory access isn't allowed.
+Robust: Automatic garbage collection, exception handling and strong type checking help prevent crashes.
+Multithreaded: A program can run several tasks concurrently using threads.
+Portable: Primitive data types have the same size on every platform, so programs behave consistently.
+High performance: The Just-In-Time (JIT) compiler turns frequently used bytecode into native machine code.
+Distributed: Libraries for networking and Remote Method Invocation (RMI) support applications that run across multiple machines.
+Dynamic: Classes are loaded at runtime, only when they're needed.
