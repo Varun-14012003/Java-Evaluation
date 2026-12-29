@@ -1,8 +1,3 @@
-Wrapper Classes:
-Wrapper Classes are classes that are used to wrap a variable before converting its type. 
-
-Autoboxing:
-It is a process to convert type of a variable like from integer to a string using wrapper classes. 
-
-Dynamic Method Dispatch:
-It is a process which connects the method body to method call at run time.
+Wrapper class: A class that represents a primitive value as an object, such as Integer for int.
+Autoboxing: The automatic conversion of a primitive value into its wrapper object, such as int to Integer.
+Dynamic method dispatch: The process of resolving a call to an overridden method at run time, based on the object's actual type.
