@@ -1,5 +1,3 @@
-Thread is the smallest unit of execution in a program.
-Java is multi threaded as it breaks down a large task into smaller ones (threads) and executes each of the smaller task independently. 
-It is synchronised as well to avoid data inconsistency. 
-It locks a thread to a resource which is needed for the execution and it gives access to a single thread at a time preventing deadlock.
-This allows the program to use CPU efficiently.
+Java is multithreaded. A single Java program can run several threads (independent paths of execution) at the same time, sharing the same memory.
+
+Every program starts with one thread, the main thread, so a program that creates no threads of its own runs its code sequentially. The JVM still runs background threads, such as garbage collection. You can create more threads by extending the Thread class or implementing the Runnable interface.
