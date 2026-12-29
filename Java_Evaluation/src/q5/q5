@@ -1,3 +1,2 @@
 Java is multithreaded. A single Java program can run several threads (independent paths of execution) at the same time, sharing the same memory.
-
 Every program starts with one thread, the main thread, so a program that creates no threads of its own runs its code sequentially. The JVM still runs background threads, such as garbage collection. You can create more threads by extending the Thread class or implementing the Runnable interface.
