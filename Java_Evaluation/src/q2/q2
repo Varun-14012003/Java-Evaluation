@@ -1,0 +1,6 @@
+Features of Java:
+1. Object Oriented: Java is an object oriented language which helps in binding the data and objects in a class. 
+2. Machine Independent: It is not dependent on the machine or OS of the machine used.
+3. Multi threading: It breaks down a task into smaller sub-task which execute independently allowing the program to utilize maximum CPU efficiency.
+4. Simple: It is a simple low level language.
+5. Platform Independent: It can run on any platform. 

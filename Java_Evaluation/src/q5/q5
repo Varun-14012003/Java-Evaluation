@@ -1,0 +1,5 @@
+Thread is the smallest unit of execution in a program.
+Java is multi threaded as it breaks down a large task into smaller ones (threads) and executes each of the smaller task independently. 
+It is synchronised as well to avoid data inconsistency. 
+It locks a thread to a resource which is needed for the execution and it gives access to a single thread at a time preventing deadlock.
+This allows the program to use CPU efficiently.
